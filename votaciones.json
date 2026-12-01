@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T18:27:00-03:00",
+  "actualizado": "2026-12-01T10:57:00-03:00",
   "votaciones": [
     {
       "id": "91765",
@@ -13,6 +13,19 @@
       "resultado": "Rechazado",
       "video": "https://www.youtube.com/watch?v=ixkrewnbqRI&t=23502s",
       "img": "2026-11-30_91765.jpg"
+    },
+    {
+      "id": "91762",
+      "fecha": "2026-11-30",
+      "hora": "12:11",
+      "sesion": "Sesión N°100",
+      "materia": "Boletín 18919-07 · Solicitud de la diputada Daniela Serrano para radicarlo en la Comisión de Seguridad Ciudadana, después de Constitución (punto 13 de la cuenta)",
+      "a_favor": 48,
+      "en_contra": 76,
+      "abstencion": 1,
+      "resultado": "Rechazado",
+      "video": "https://www.youtube.com/watch?v=ixkrewnbqRI&t=1615s",
+      "img": "2026-11-30_91762.jpg"
     },
     {
       "id": "91745",
