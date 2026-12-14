@@ -1,6 +1,58 @@
 {
- "actualizado": "2026-12-14T18:10:00-03:00",
+ "actualizado": "2026-12-14T20:45:00-03:00",
  "votaciones": [
+  {
+   "id": "P203058",
+   "fecha": "2026-12-14",
+   "hora": "20:30",
+   "sesion": "Sesión N°103",
+   "materia": "Boletín 18940 · Reajuste general de remuneraciones del sector público · votación particular (ID panel 203058)",
+   "a_favor": 77,
+   "en_contra": 58,
+   "abstencion": 3,
+   "resultado": "Aprobado",
+   "video": "https://www.youtube.com/watch?v=TMlLqglK6hM&t=43764s",
+   "img": "2026-12-14_P203058.jpg"
+  },
+  {
+   "id": "P202508",
+   "fecha": "2026-12-14",
+   "hora": "20:25",
+   "sesion": "Sesión N°103",
+   "materia": "Boletín 18940 · Reajuste general de remuneraciones del sector público · votación particular (ID panel 202508)",
+   "a_favor": 75,
+   "en_contra": 56,
+   "abstencion": 8,
+   "resultado": "Aprobado",
+   "video": "https://www.youtube.com/watch?v=TMlLqglK6hM&t=43413s",
+   "img": "2026-12-14_P202508.jpg"
+  },
+  {
+   "id": "P202437",
+   "fecha": "2026-12-14",
+   "hora": "20:24",
+   "sesion": "Sesión N°103",
+   "materia": "Boletín 18940 · Reajuste general de remuneraciones del sector público · votación particular (ID panel 202437)",
+   "a_favor": 72,
+   "en_contra": 64,
+   "abstencion": 3,
+   "resultado": "Aprobado",
+   "video": "https://www.youtube.com/watch?v=TMlLqglK6hM&t=43382s",
+   "img": "2026-12-14_P202437.jpg"
+  },
+  {
+   "id": "P202152",
+   "fecha": "2026-12-14",
+   "hora": "20:21",
+   "sesion": "Sesión N°103",
+   "materia": "Boletín 18940 · Reajuste general de remuneraciones del sector público · votación particular (ID panel 202152)",
+   "a_favor": 68,
+   "en_contra": 67,
+   "abstencion": 4,
+   "resultado": "Aprobado",
+   "video": "https://www.youtube.com/watch?v=TMlLqglK6hM&t=43218s",
+   "img": "2026-12-14_P202152.jpg"
+  },
   {
    "id": "91844",
    "fecha": "2026-12-14",
