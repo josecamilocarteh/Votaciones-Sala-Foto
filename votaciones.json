@@ -1,6 +1,32 @@
 {
- "actualizado": "2026-12-02T16:55:00-03:00",
+ "actualizado": "2026-12-14T18:10:00-03:00",
  "votaciones": [
+  {
+   "id": "91844",
+   "fecha": "2026-12-14",
+   "hora": "17:24",
+   "sesion": "Sesión N°103",
+   "materia": "Creación de Comisión Especial Investigadora (quórum 2/5)",
+   "a_favor": 80,
+   "en_contra": 42,
+   "abstencion": 9,
+   "resultado": "Aprobado",
+   "video": "https://www.youtube.com/watch?v=TMlLqglK6hM&t=32602s",
+   "img": "2026-12-14_91844.jpg"
+  },
+  {
+   "id": "91843",
+   "fecha": "2026-12-14",
+   "hora": "17:22",
+   "sesion": "Sesión N°103",
+   "materia": "Cambio de trámite (solicitud para modificar la comisión a la que se envía un proyecto)",
+   "a_favor": 67,
+   "en_contra": 58,
+   "abstencion": 0,
+   "resultado": "Aprobado",
+   "video": "https://www.youtube.com/watch?v=TMlLqglK6hM&t=32445s",
+   "img": "2026-12-14_91843.jpg"
+  },
   {
    "id": "91820",
    "fecha": "2026-12-02",
