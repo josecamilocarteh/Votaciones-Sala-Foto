@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T20:45:00-03:00",
+ "actualizado": "2026-12-14T20:47:00-03:00",
  "votaciones": [
   {
    "id": "P203058",
@@ -52,6 +52,71 @@
    "resultado": "Aprobado",
    "video": "https://www.youtube.com/watch?v=TMlLqglK6hM&t=43218s",
    "img": "2026-12-14_P202152.jpg"
+  },
+  {
+   "id": "P201625",
+   "fecha": "2026-12-14",
+   "hora": "20:16",
+   "sesion": "Sesión N°103",
+   "materia": "Boletín 18940 · Reajuste general de remuneraciones del sector público · votación particular (ID panel 201625)",
+   "a_favor": 55,
+   "en_contra": 75,
+   "abstencion": 9,
+   "resultado": "Rechazado",
+   "video": "https://www.youtube.com/watch?v=TMlLqglK6hM&t=42891s",
+   "img": "2026-12-14_P201625.jpg"
+  },
+  {
+   "id": "P201307",
+   "fecha": "2026-12-14",
+   "hora": "20:13",
+   "sesion": "Sesión N°103",
+   "materia": "Boletín 18940 · Reajuste general de remuneraciones del sector público · votación particular (ID panel 201307)",
+   "a_favor": 56,
+   "en_contra": 72,
+   "abstencion": 10,
+   "resultado": "Rechazado",
+   "video": "https://www.youtube.com/watch?v=TMlLqglK6hM&t=42694s",
+   "img": "2026-12-14_P201307.jpg"
+  },
+  {
+   "id": "P200624",
+   "fecha": "2026-12-14",
+   "hora": "20:06",
+   "sesion": "Sesión N°103",
+   "materia": "Boletín 18940 · Reajuste general de remuneraciones del sector público · votación particular (ID panel 200624)",
+   "a_favor": 85,
+   "en_contra": 40,
+   "abstencion": 13,
+   "resultado": "Aprobado",
+   "video": "https://www.youtube.com/watch?v=TMlLqglK6hM&t=42290s",
+   "img": "2026-12-14_P200624.jpg"
+  },
+  {
+   "id": "P200537",
+   "fecha": "2026-12-14",
+   "hora": "20:05",
+   "sesion": "Sesión N°103",
+   "materia": "Boletín 18940 · Reajuste general de remuneraciones del sector público · votación particular (ID panel 200537)",
+   "a_favor": 82,
+   "en_contra": 49,
+   "abstencion": 6,
+   "resultado": "Aprobado",
+   "video": "https://www.youtube.com/watch?v=TMlLqglK6hM&t=42243s",
+   "img": "2026-12-14_P200537.jpg"
+  },
+  {
+   "id": "P200111",
+   "fecha": "2026-12-14",
+   "hora": "20:01",
+   "sesion": "Sesión N°103",
+   "materia": "Boletín 18940 · Reajuste general de remuneraciones del sector público · votación particular (ID panel 200111)",
+   "a_favor": 55,
+   "en_contra": 70,
+   "abstencion": 13,
+   "resultado": "Rechazado",
+   "video": "https://www.youtube.com/watch?v=TMlLqglK6hM&t=41977s",
+   "img": "2026-12-14_P200111.jpg"
   },
   {
    "id": "91844",
