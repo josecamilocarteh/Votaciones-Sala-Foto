@@ -1,6 +1,19 @@
 {
- "actualizado": "2026-12-14T20:47:00-03:00",
+ "actualizado": "2026-12-15T11:33:03-03:00",
  "votaciones": [
+  {
+   "id": "91892",
+   "fecha": "2026-12-15",
+   "hora": "10:10",
+   "sesion": "Sesión N°104",
+   "materia": "Cambio de trámite (solicitud para modificar la comisión a la que se envía un proyecto)",
+   "a_favor": 36,
+   "en_contra": 30,
+   "abstencion": 3,
+   "resultado": "Aprobado",
+   "video": "https://www.youtube.com/watch?v=i--wG6sB6uQ&t=4889s",
+   "img": "2026-12-15_91892.jpg"
+  },
   {
    "id": "P203058",
    "fecha": "2026-12-14",
