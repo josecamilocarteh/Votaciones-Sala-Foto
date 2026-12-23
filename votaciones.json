@@ -1,6 +1,32 @@
 {
-  "actualizado": "2026-12-23T11:15:00-03:00",
+  "actualizado": "2026-12-23T13:58:00-03:00",
   "votaciones": [
+    {
+      "id": "92144",
+      "fecha": "2026-12-23",
+      "hora": "12:37",
+      "sesion": "Sesión N°111",
+      "materia": "Boletín 18594-25 · Modifica el Código Penal y el Código Procesal Penal para sancionar la extorsión territorial y el cobro de protección · votación en general",
+      "a_favor": 127,
+      "en_contra": 0,
+      "abstencion": 0,
+      "resultado": "Aprobado",
+      "video": "https://www.youtube.com/watch?v=seayuZhjpjw&t=11228s",
+      "img": "2026-12-23_92144.jpg"
+    },
+    {
+      "id": "92143",
+      "fecha": "2026-12-23",
+      "hora": "12:28",
+      "sesion": "Sesión N°111",
+      "materia": "Boletín 18594-25 · Solicitud del jefe de comité del Partido Republicano para el cierre del debate (extorsión territorial y cobro de protección)",
+      "a_favor": 51,
+      "en_contra": 32,
+      "abstencion": 3,
+      "resultado": "Aprobado",
+      "video": "https://www.youtube.com/watch?v=seayuZhjpjw&t=10726s",
+      "img": "2026-12-23_92143.jpg"
+    },
     {
       "id": "92140",
       "fecha": "2026-12-23",
