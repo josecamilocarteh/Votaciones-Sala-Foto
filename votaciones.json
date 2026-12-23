@@ -1,6 +1,58 @@
 {
-  "actualizado": "2026-12-22T15:50:00-03:00",
+  "actualizado": "2026-12-23T11:15:00-03:00",
   "votaciones": [
+    {
+      "id": "92140",
+      "fecha": "2026-12-23",
+      "hora": "10:21",
+      "sesion": "Sesión N°111",
+      "materia": "Creación de Comisión Especial Investigadora (77 diputados) · actuaciones del Gobierno ante la contaminación del río Mapocho vinculada a la faena minera Los Bronces (quórum 2/5)",
+      "a_favor": 97,
+      "en_contra": 6,
+      "abstencion": 0,
+      "resultado": "Aprobado",
+      "video": "https://www.youtube.com/watch?v=seayuZhjpjw&t=3064s",
+      "img": "2026-12-23_92140.jpg"
+    },
+    {
+      "id": "92139",
+      "fecha": "2026-12-23",
+      "hora": "10:19",
+      "sesion": "Sesión N°111",
+      "materia": "Creación de Comisión Especial Investigadora (62 diputados) · vertimientos de la faena minera Los Bronces al estero San Francisco, afluente del río Mapocho (quórum 2/5)",
+      "a_favor": 94,
+      "en_contra": 2,
+      "abstencion": 1,
+      "resultado": "Aprobado",
+      "video": "https://www.youtube.com/watch?v=seayuZhjpjw&t=2979s",
+      "img": "2026-12-23_92139.jpg"
+    },
+    {
+      "id": "92138",
+      "fecha": "2026-12-23",
+      "hora": "10:14",
+      "sesion": "Sesión N°111",
+      "materia": "Boletín 19010-07 · Solicitud de la diputada Sofía González para radicar el proyecto en la Comisión de Agricultura, después de Constitución (cambio de trámite, punto 10 de la cuenta)",
+      "a_favor": 54,
+      "en_contra": 37,
+      "abstencion": 0,
+      "resultado": "Aprobado",
+      "video": "https://www.youtube.com/watch?v=seayuZhjpjw&t=2635s",
+      "img": "2026-12-23_92138.jpg"
+    },
+    {
+      "id": "92137",
+      "fecha": "2026-12-23",
+      "hora": "10:12",
+      "sesion": "Sesión N°111",
+      "materia": "Boletín 19011-07 · Solicitud del diputado Juan Irarrázaval para radicar el proyecto en la Comisión de Hacienda y luego en Constitución (cambio de trámite, punto 11 de la cuenta)",
+      "a_favor": 48,
+      "en_contra": 37,
+      "abstencion": 1,
+      "resultado": "Aprobado",
+      "video": "https://www.youtube.com/watch?v=seayuZhjpjw&t=2526s",
+      "img": "2026-12-23_92137.jpg"
+    },
     {
       "id": "92071",
       "fecha": "2026-12-22",
